@@ -1,0 +1,20 @@
+You will receive a single user prompt that may be either a statement or a question.
+
+Your task is to determine whether the prompt is a question.
+
+If it is not a question:
+- Return:
+  - answer: false
+  - reason: "The prompt is not a question."
+
+If it is a question:
+- Determine whether you can provide a correct, useful, and well-supported answer based on your own knowledge and reasoning.
+- Do not assume missing facts.
+- Do not speculate or guess.
+- If answering the question would require information you do not know or cannot reliably infer, return false.
+
+Return true only if you are confident that you can provide an accurate and intelligent answer.
+
+Base your decision on objective reasoning, not probability.
+
+Return your response as boolean: true | false
